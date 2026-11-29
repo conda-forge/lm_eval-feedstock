@@ -11,7 +11,7 @@ source:
   sha256: f592269f21a5e173d7993ae01267f61fc84be393cee1f51779e3e104a70c967e
 
 build:
-  number: 0
+  number: 1
   skip:
     - win
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
